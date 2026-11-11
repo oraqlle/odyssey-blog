@@ -9,7 +9,7 @@ draft = false
 tags = ["c", "interpreters", "parsing", "lox", "language design"]
 
 [extra]
-#images = [""]
+images = ["clox-diagrams.png"]
 status = "Complete"
 source = "https://codeberg.org/oraqlle/clox/src/branch/uni/reads-native"
 +++
@@ -30,6 +30,10 @@ floating-point numbers.
 
 I have also extended the original implementation to allow user input via a builtin
 `reads()` command.
+
+## Visualisations
+
+{{ image(src="clox-diagrams.png", alt="Some diagrams explaining the inner workings of clox") }}
 
 ## Credit
 
