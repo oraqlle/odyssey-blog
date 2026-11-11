@@ -1,6 +1,6 @@
 +++
 title = "Learning Programming from Slides Sucks"
-date = 2026-07-02
+date = 2024-07-02
 [taxonomies]
 tags= ["thoughts", "learning"]
 +++
@@ -35,5 +35,3 @@ gave new recruits a concrete resource to refer back to whenever they got stuck s
 very happy with the outcome. Since then it has been further developed by other HPC
 training leads of MDN to include OS and cloud computing concepts which is a testament to
 the open-content approach the book allows.
-
-Anyone, just wanted to yap. I think mdbook is pretty cool.

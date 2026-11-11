@@ -5,5 +5,5 @@ template = "posts.html"
 page_template = "post.html"
 +++
 
-My various writings over the years.
+Some thoughts or notes.
 
